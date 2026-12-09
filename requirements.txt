@@ -1,0 +1,9 @@
+# Core dependencies for scripts/build_dual_layer_pdf.py
+pymupdf>=1.24.0
+numpy>=1.26.0
+rapidocr>=3.0.0
+onnxruntime>=1.18.0
+
+# Optional:
+# - For Windows GPU acceleration, replace onnxruntime with: onnxruntime-directml
+# - For converting PDFs to raw Markdown + LaTeX before running clean_mineru_md.py: mineru
